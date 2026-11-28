@@ -1,33 +1,30 @@
 <p align="center"><img src="stageflow-logo.png" alt="StageFlow" width="680"></p>
 
-# StageFlow — 2027.1.27 · Windows et macOS
+# StageFlow — Windows 2027.1.28 · macOS 2027.1.27
 
 Préparez les patchs, les retours, les notes et les plans de scène dans un même projet.
 
 **Essai complet de 30 jours, puis licence permanente à 79 € TTC pour Windows ou macOS.** Le pack StageFlow, StageDesk, StageMark et StageMon coûte 199 € TTC. L’achat peut être réalisé sans compte et rattaché ensuite à un compte après vérification de l’adresse de commande.
 
-**[Windows](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.27/StageFlow-Setup.exe)** · **[Mac Apple Silicon](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.27/StageFlow-2027.1.27-macos-arm64.dmg)** · **[Mac Intel](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.27/StageFlow-2027.1.27-macos-x64.dmg)**
+**[Windows](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.28/StageFlow-Setup.exe)** · **[Mac Apple Silicon](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.27/StageFlow-2027.1.27-macos-arm64.dmg)** · **[Mac Intel](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.27/StageFlow-2027.1.27-macos-x64.dmg)**
 
-[Site SiLeMIO](https://www.silemio.com/logiciels/stageflow) · [Notes Windows FR/EN](https://github.com/Mamat79/StageFlow/releases/download/v2027.1.27/RELEASE_NOTES_2027.1.27-Windows.md) · [Notes macOS FR/EN](https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.27)
+[Site SiLeMIO](https://www.silemio.com/logiciels/stageflow) · [Notes de version FR/EN](https://github.com/Mamat79/StageFlow/releases/tag/v2027.1.28)
 
-**Windows 2027.1.27** permet d’importer une sélection de fiches ou un dossier avec ses sous-dossiers. L’onglet **Plan de scène** du groupe affiche l’image source. Ouvrez le plan pour la redimensionner, la régler ou vectoriser des contours. StageFlow et StageMark Windows partagent ces réglages de plan.
+**Windows 2027.1.28.** Ouvrez **Optimiser les patchs…** à côté de l’import des fiches. Comparez les propositions entre groupes, choisissez les micros et restaurez le patch d’origine d’un groupe si besoin.
 
-**Windows 2027.1.27** imports a selection of riders or a folder with its subfolders. Find the original image in the group’s **Stage plan** tab. Open the plan to resize it, adjust it, or vectorize outlines. StageFlow and StageMark for Windows share these plan settings.
+**Windows 2027.1.28.** Open **Optimize patches…** next to the rider import. Compare changes across bands, choose microphone models and restore one band’s original patch if needed.
 
 ## Dans cette version
 
 - **StageFlow LIVE sur Windows et macOS.** Ouvrez la session dans la fenêtre principale, modifiez le patch et gérez vos alertes par poste.
 
-
 - **Rejoindre une session LIVE.** Sur un autre poste, choisissez le projet diffusé et saisissez le code à six chiffres. Avec un hôte compatible, les modifications du patch se répercutent dans les deux sens.
-
 
 - **Plan de groupe éditable.** La fiche technique sert de fond. Ajoutez les micros choisis et simplifiez les tracés dans le même projet local partagé avec StageMark.
 - **Commun à la demande.** Les nouvelles paires et les nouveaux groupes démarrent avec la case décochée.
 
 - **Panneaux modulables.** Sur Windows, déplacez ou détachez Groupes, Patch et Projet · Tableur depuis Affichage. Sur Mac, déplacez ou détachez Projet · Tableur. La disposition est mémorisée et peut être réinitialisée.
 - **Dépannage du QR code.** Sous le code de la télécommande, retrouvez les étapes Android et iPhone/iPad. Les notices FR et EN détaillent le dépannage.
-
 
 - **Excel direct sur Windows.** Connectez Excel installé sur le PC, puis laissez **Synchronisation directe** cochée. Les saisies validées passent dans les deux sens sans fermer le classeur ni recréer ses feuilles. Modifiez le patch dans **Commun**. Aucun complément à installer. Le mode manuel reste disponible en décochant la case.
 - **Conflits explicites.** Si les deux côtés modifient différemment le même champ, le direct se suspend. **Comparer et résoudre…** permet de choisir les valeurs à conserver. Les changements de structure et de pagination des notes nécessitent une mise à jour manuelle. Enregistrez le projet et le classeur pour conserver leurs données sur disque. Le temps d’échange dépend du projet et d’Excel.
